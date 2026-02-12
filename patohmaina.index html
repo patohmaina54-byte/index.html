@@ -1,0 +1,98 @@
+ <h1>Patoh Maina</h1>
+            <p>
+                <a href="about">About Me</a>  
+                <a href="education">Education</a> 
+                <a href="hobbies">Hobbies</a> 
+                <a href="skills">HTML Skills Documentation</a>
+            </p>
+
+    <main>
+        <section ="about">
+            <h2>Professional Background</h2>
+            <p>
+                Welcome to my profile! I am a dedicated student with a background in 
+                <b><i>Business Information and Technology</b></i>.<p>I am passionate 
+                about technology and how it can be used to solve business challenges.</p>
+            </p>
+        </section>
+
+        <section ="education">
+            <h2>Education Background</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Institution</th>
+                        <th>Level/Course</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Kiminini Primary School</td>
+                        <td>Primary Education</td>
+                    </tr>
+                    <tr>
+                        <td>St. Francis Boys High School</td>
+                        <td>Secondary Education</td>
+                    </tr>
+                    <tr>
+                        <td>KCA University</td>
+                        <td>Diploma in Business Information and Technology</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section ="hobbies">
+            <h2>Interests & Hobbies</h2>
+            <p>When I am not studying, I enjoy the following activities:</p>
+            <ul>
+                <li>Traveling to new places</li>
+                <li>Riding and Cycling</li>
+                <li>Watching movies</li>
+            </ul>
+            <p><b>My Favorite Movie:</b> <em>The Journey to the West</em></p>
+        </section>
+
+        <section ="skills">
+            <h2>HTML as One of My Core Skills</h2>
+            <p>
+                HTML (HyperText Markup Language) is the standard markup language used to 
+                create the structure of web pages.<p>It is not a programming language, 
+                but a system for organizing content.</p>
+            </p>
+
+            <h3>Documentation of Elements</h3>
+            
+            <article>
+                <h4>1. Structural Elements (e.g., &lt;header&gt;, &lt;main&gt;)</h4>
+                <ul>
+                    <li><b>What it is:</b> Tags that define the layout regions.</li>
+                    <li><b>Usage:</b> Used to give meaning to the blocks of the page.</li>
+                    <li><b>Correctness:</b> Use &lt;main&gt; only once per page.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h4>2. Links (&lt;a&gt;)</h4>
+                <ul>
+                    <li><b>What it is:</b> The Anchor element.</li>
+                    <li><b>Usage:</b> Used to create hyperlinks to other pages or sections.</li>
+                    <li><b>Correctness:</b> Must include the <code>href</code> attribute to function.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h4>3. Tables (&lt;table&gt;)</h4>
+                <ul>
+                    <li><b>What it is:</b> An element for displaying tabular data.</li>
+                    <li><b>Usage:</b> Used to organize data into rows and columns.</li>
+                    <li><b>Correctness:</b> Use &lt;tr&gt; for rows and &lt;td&gt; for data cells.</li>
+                </ul>
+            </article>
+            
+            </section>
+
+
+           <a href="PATOHPATIZ.html">WELCOME TO PATOHPATIZ WEBSITE.AC.KE</a> 
+
+        <p>&copy; 2026 Patoh Maina
